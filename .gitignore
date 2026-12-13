@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated reports
+*.wav
+*.flac
+*.ogg
+*.aiff
+*.aif
+results/*
+!results/.gitkeep
+
+# IDE and OS
+.idea/
+.DS_Store
+.streamlit/
+
+# Previous PyCharm/Streamlit implementation and intermediate notebook
+app/
+docs/
+EcoSound_практика.ipynb
